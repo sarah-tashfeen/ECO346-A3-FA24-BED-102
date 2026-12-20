@@ -14,6 +14,7 @@ ISO_A3 shows -99 for Norway and France, which is a known issue for countries wit
 
 ## Question 2
 A choropleth should use Equal Earth because it keeps areas accurate. Choropleths use area to communicate data, so the projection needs to preserve the actual size of countries. Web Mercator makes land farther from the equator look bigger. In my table, Europe covers 31.1% of the map compared to Africa's 10.2%, but in Equal Earth, Africa covers 22.2% while Europe covers 17.1%. Mercator makes Europe appear three times larger than Africa, even though Africa is actually bigger. This gives high-latitude countries more visual importance than they should have.
+Figure: figures/fig2_projections.svg (Web Mercator beside Equal Earth)
 | Continent | Web Mercator % | Equal Earth % |
 |---|---|---|
 | Africa | 10.2 | 22.2 |
